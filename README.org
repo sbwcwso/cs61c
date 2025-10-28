@@ -1,0 +1,2 @@
+* 个人 CS61C 作业代码仓库，仅供参考
+* 其它内容可参考 [[https://sbwcwso.github.io/CSStudy/#/page/cs61c][个人 CS61C 学习笔记]]

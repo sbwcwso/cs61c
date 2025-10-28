@@ -1,0 +1,12 @@
+[submodule "project/proj1"]
+	path = project/proj1
+	url = git@github.com:sbwcwso/cs61c-proj1.git
+[submodule "project/proj2"]
+	path = project/proj2
+	url = git@github.com:sbwcwso/cs61c-proj2.git
+[submodule "project/proj3"]
+	path = project/proj3
+	url = git@github.com:sbwcwso/cs61c-proj3.git
+[submodule "project/proj4"]
+	path = project/proj4
+	url = git@github.com:sbwcwso/cs61c-proj4.git
