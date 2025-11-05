@@ -1,3 +1,6 @@
+[submodule "CS61C-lab"]
+	path = CS61C-lab
+	url = git@github.com:sbwcwso/cs61c-lab.git
 [submodule "project/proj1"]
 	path = project/proj1
 	url = git@github.com:sbwcwso/cs61c-proj1.git
